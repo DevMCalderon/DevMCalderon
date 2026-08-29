@@ -17,6 +17,6 @@ I specialize in business projects such as eCommerce, ERP, CRM, admin dashboards,
 
 <div align=center>
 
- <img height=110 src="https://streak-stats.demolab.com?user=DevMCalderon&theme=tokyonight-duo&hide_border=true&locale=es&card_height=170" alt="GitHub Streak"/>
+ <img height=120 src="https://github-readme-streak-stats.herokuapp.com?user=DevMCalderon&theme=tokyonight-duo&hide_border=true&locale=es&card_height=170" alt="GitHub Streak"/>
 
 </div>
